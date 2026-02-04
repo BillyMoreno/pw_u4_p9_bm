@@ -1,28 +1,29 @@
-<!-- App.vue -->
 <template>
-  <div id="app">
-    <nav>
-      <router-link to="/mostrar-todos">Mostrar Todos</router-link> |
-      <router-link to="/mostrar-por-id">Mostrar por ID</router-link> |
-      <router-link to="/guardar">Guardar</router-link> |
-      <router-link to="/actualizar">Actualizar</router-link> |
-      <router-link to="/actualizar-parcial">Actualizar Parcial</router-link> |
-      <router-link to="/borrar">Borrar</router-link>
-    </nav>
-    <router-view/>
-  </div>
+  <nav>
+    <router-link to="/">Home</router-link> |
+    <router-link to="/estudiantes">Estudiantes</router-link>
+  </nav>
+  <router-view />
 </template>
 
 <style>
+#app {
+  font-family: Avenir, Helvetica, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-align: center;
+  color: #2c3e50;
+}
+
 nav {
-  padding: 15px;
-  background: #f0f0f0;
+  padding: 30px;
 }
+
 nav a {
-  margin-right: 10px;
   font-weight: bold;
-  color: #333;
+  color: #2c3e50;
 }
+
 nav a.router-link-exact-active {
   color: #42b983;
 }
